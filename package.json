@@ -1,0 +1,23 @@
+{
+  "name": "corp-city",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w @corp/server",
+    "typecheck": "tsc -p packages/shared && tsc -p apps/server && tsc -p apps/web",
+    "e2e": "tsx scripts/e2e.ts",
+    "dev:web": "npm run dev -w @corp/web",
+    "build:web": "npm run build -w @corp/web"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "ws": "^8.18.0"
+  }
+}
